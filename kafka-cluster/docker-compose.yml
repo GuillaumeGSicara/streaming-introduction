@@ -1,0 +1,15 @@
+name: "my-very-own-kafka-cluster"
+version: "3.8"
+services:
+  # All Kafka nodes, being RKraft, or brokers, all use the same image 
+  # in the form of apache/kafka:<VERSION>
+  #
+  # This example uses RKraft, which is integrated to the kafka image, 
+  # If you use Zookeeper, you will need to configure it separatly, which is a bit
+  # more complicated and out of the scope here
+
+  # This is the ...
+  kafka:
+   ...
+
+  
